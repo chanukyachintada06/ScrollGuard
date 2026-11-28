@@ -1,0 +1,6 @@
+{
+  "name": "ScrollGuard",
+  "description": "Privacy-first short-form video monitor and app locker for Instagram Reels and YouTube Shorts with SQLCipher-encrypted local storage and encrypted Google Drive backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

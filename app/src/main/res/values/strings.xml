@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ScrollGuard</string>
+    <string name="accessibility_service_label">ScrollGuard Short-Form Monitor</string>
+    <string name="accessibility_service_description">Detects Instagram Reels and YouTube Shorts feeds on-device to count scrolled videos, track active feed duration, and enforce your configured focus locks. Zero data leaves your device.</string>
+    <string name="notification_channel_guard_name">Focus Guard &amp; Locks</string>
+    <string name="notification_channel_guard_desc">Alerts when a Reels or Shorts limit is reached or a lock is active.</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_sessions">Sessions</string>
+    <string name="nav_rules">Limits</string>
+    <string name="nav_vault">Vault</string>
+    <string name="lock_gate_title">Focus Limit Reached</string>
+    <string name="backup_mime_type">application/octet-stream</string>
+</resources>
